@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="墨观 宣纸 Xuanzhi">
+<rect x="0" y="0" width="1200" height="760" rx="14" fill="#f7f4ed" stroke="#d6ccb9" stroke-width="1"/>
+<rect x="0" y="0" width="1200" height="52" fill="#f1ece2"/>
+<line x1="0" y1="52" x2="1200" y2="52" stroke="#d6ccb9" stroke-width="1"/>
+<circle cx="28" cy="26" r="6" fill="#c34435"/>
+<circle cx="52" cy="26" r="6" fill="#b14b28"/>
+<circle cx="76" cy="26" r="6" fill="#1a6840"/>
+<text x="104" y="32" font-family="Songti SC, Noto Serif SC, SimSun, serif" font-size="16" fill="#35322d">宣纸<tspan dx="10" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#746b5e">Xuanzhi</tspan></text>
+<text x="1172" y="32" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="11" fill="#0f59a4" text-anchor="end" letter-spacing="1">LIGHT</text>
+<rect x="0" y="52" width="240" height="708" fill="#f1ece2"/>
+<line x1="240" y1="52" x2="240" y2="760" stroke="#d6ccb9" stroke-width="1"/>
+<rect x="12" y="76" width="216" height="40" rx="8" fill="#e4dbcc"/>
+<rect x="26" y="92" width="14" height="14" rx="3" fill="#0f59a4"/>
+<text x="52" y="96" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#35322d">Spaces</text>
+<rect x="26" y="136" width="14" height="14" rx="3" fill="#0f59a4"/>
+<text x="52" y="140" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b564c">Agents</text>
+<rect x="26" y="180" width="14" height="14" rx="3" fill="#0f59a4"/>
+<text x="52" y="184" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b564c">Files</text>
+<rect x="26" y="224" width="14" height="14" rx="3" fill="#0f59a4"/>
+<text x="52" y="228" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b564c">Changes</text>
+<rect x="26" y="268" width="14" height="14" rx="3" fill="#0f59a4"/>
+<text x="52" y="272" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b564c">Settings</text>
+<rect x="240" y="52" width="960" height="548" fill="#f7f4ed"/>
+<rect x="256" y="60" width="150" height="26" rx="6" fill="#f1ece2"/>
+<text x="270" y="78" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12" fill="#35322d">theme.ts</text>
+<text x="436" y="78" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12" fill="#746b5e">palette.ts</text>
+<text x="560" y="78" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12" fill="#746b5e">ghostty</text>
+<text x="272" y="124" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#c34435">import</tspan><tspan fill="#35322d"> { inkstone } </tspan><tspan fill="#c34435">from</tspan><tspan fill="#65706f"> './palette'</tspan></text>
+<text x="272" y="150" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#65706f">// one palette, six themes</tspan></text>
+<text x="272" y="176" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#c34435">const</tspan><tspan fill="#35322d"> theme = </tspan><tspan fill="#0f59a4">defineTheme</tspan><tspan fill="#746b5e">({</tspan></text>
+<text x="272" y="202" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#35322d">  name</tspan><tspan fill="#746b5e">:</tspan><tspan fill="#65706f"> 'xuanmo'</tspan><tspan fill="#746b5e">,</tspan></text>
+<text x="272" y="228" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#813c85">  surface</tspan><tspan fill="#746b5e">:</tspan><tspan fill="#35322d"> ink</tspan><tspan fill="#813c85">.surface</tspan><tspan fill="#813c85">.base</tspan><tspan fill="#746b5e">,</tspan></text>
+<text x="272" y="254" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#813c85">  action</tspan><tspan fill="#746b5e">:</tspan><tspan fill="#35322d"> ink</tspan><tspan fill="#813c85">.action</tspan><tspan fill="#746b5e">,</tspan></text>
+<text x="272" y="280" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#813c85">  ansi</tspan><tspan fill="#746b5e">:</tspan><tspan fill="#35322d"> ink</tspan><tspan fill="#813c85">.ansi</tspan><tspan fill="#746b5e">,</tspan></text>
+<text x="272" y="306" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#813c85">  accent</tspan><tspan fill="#746b5e">:</tspan><tspan fill="#35322d"> ink</tspan><tspan fill="#813c85">.action</tspan><tspan fill="#746b5e">,</tspan></text>
+<text x="272" y="332" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#813c85">  charts</tspan><tspan fill="#746b5e">:</tspan><tspan fill="#35322d"> [ink.action, ink.string],</tspan></text>
+<text x="272" y="358" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#813c85">  comment</tspan><tspan fill="#746b5e">:</tspan><tspan fill="#35322d"> ink.text.muted,</tspan></text>
+<text x="272" y="384" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#813c85">  status</tspan><tspan fill="#746b5e">:</tspan><tspan fill="#35322d"> { error: ink.status.error },</tspan></text>
+<text x="272" y="410" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#746b5e">} satisfies Inkstone);</tspan></text>
+<text x="272" y="436" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#35322d"></tspan></text>
+<text x="272" y="462" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#c34435">export default</tspan><tspan fill="#35322d"> theme</tspan></text>
+<text x="272" y="488" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve"><tspan fill="#65706f">// six themes, one inkstone</tspan></text>
+<rect x="240" y="600" width="960" height="160" fill="#f7f4ed"/>
+<line x1="240" y1="600" x2="1200" y2="600" stroke="#d6ccb9" stroke-width="1"/>
+<text x="272" y="636" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#35322d" xml:space="preserve">$ inkstone --theme xuanzhi</text>
+<text x="272" y="664" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#1a6840" xml:space="preserve">✓ 16 ANSI slots, one palette</text>
+<text x="272" y="692" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#126e82" xml:space="preserve">墨观 Inkstone · 宣纸</text>
+<circle cx="272" cy="728" r="6.5" fill="#5b564c"/>
+<circle cx="306" cy="728" r="6.5" fill="#c83c2d"/>
+<circle cx="340" cy="728" r="6.5" fill="#1a6840"/>
+<circle cx="374" cy="728" r="6.5" fill="#806332"/>
+<circle cx="408" cy="728" r="6.5" fill="#0f59a4"/>
+<circle cx="442" cy="728" r="6.5" fill="#813c85"/>
+<circle cx="476" cy="728" r="6.5" fill="#126e82"/>
+<circle cx="510" cy="728" r="6.5" fill="#8b8172"/>
+<circle cx="544" cy="728" r="6.5" fill="#a1988a"/>
+<circle cx="578" cy="728" r="6.5" fill="#c23142"/>
+<circle cx="612" cy="728" r="6.5" fill="#207f4c"/>
+<circle cx="646" cy="728" r="6.5" fill="#b78b26"/>
+<circle cx="680" cy="728" r="6.5" fill="#2b73af"/>
+<circle cx="714" cy="728" r="6.5" fill="#ba2f7b"/>
+<circle cx="748" cy="728" r="6.5" fill="#0f95b0"/>
+<circle cx="782" cy="728" r="6.5" fill="#b3a998"/>
+</svg>

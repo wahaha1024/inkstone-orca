@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 708" role="img" aria-label="墨观 Inkstone 六套主题一览">
+<rect x="0" y="0" width="1680" height="708" fill="#0e0d13"/>
+<text x="64" y="64" font-family="Songti SC, Noto Serif SC, SimSun, serif" font-size="30" fill="#e9e3d7">墨观 Inkstone</text>
+<text x="64" y="92" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#8f8899">六套中国传统色 · Orca 界面与终端</text>
+<rect x="64" y="124" width="500" height="260" rx="12" fill="#14131a" stroke="#343240" stroke-width="1"/>
+<text x="84" y="158" font-family="Songti SC, Noto Serif SC, SimSun, serif" font-size="15" fill="#d4cec4">玄墨<tspan dx="8" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#8b8597">Xuanmo</tspan></text>
+<text x="544" y="158" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="10" fill="#619ac3" text-anchor="end" letter-spacing="0.6">DARK</text>
+<rect x="84" y="182" width="180" height="8" rx="4" fill="#14131a"/>
+<rect x="84" y="197" width="180" height="8" rx="4" fill="#d4cec4"/>
+<rect x="84" y="212" width="180" height="8" rx="4" fill="#d8574a"/>
+<rect x="84" y="227" width="180" height="8" rx="4" fill="#2bae85"/>
+<rect x="84" y="242" width="180" height="8" rx="4" fill="#619ac3"/>
+<rect x="364" y="182" width="180" height="132" rx="8" fill="#14131a" stroke="#343240" stroke-width="1"/>
+<rect x="376" y="200" width="140" height="6" rx="3" fill="#2bae85"/>
+<rect x="376" y="220" width="140" height="6" rx="3" fill="#d4cec4"/>
+<rect x="376" y="240" width="140" height="6" rx="3" fill="#57c3c2"/>
+<circle cx="84" cy="274" r="4" fill="#3a3646"/>
+<circle cx="100" cy="274" r="4" fill="#e1505d"/>
+<circle cx="116" cy="274" r="4" fill="#2bae85"/>
+<circle cx="132" cy="274" r="4" fill="#e2c027"/>
+<circle cx="148" cy="274" r="4" fill="#619ac3"/>
+<circle cx="164" cy="274" r="4" fill="#c08eaf"/>
+<circle cx="180" cy="274" r="4" fill="#57c3c2"/>
+<circle cx="196" cy="274" r="4" fill="#cfc8bb"/>
+<circle cx="84" cy="294" r="4" fill="#6b6478"/>
+<circle cx="100" cy="294" r="4" fill="#ea586c"/>
+<circle cx="116" cy="294" r="4" fill="#45b787"/>
+<circle cx="132" cy="294" r="4" fill="#eed045"/>
+<circle cx="148" cy="294" r="4" fill="#8fb2c9"/>
+<circle cx="164" cy="294" r="4" fill="#d1c2d3"/>
+<circle cx="180" cy="294" r="4" fill="#93d5dc"/>
+<circle cx="196" cy="294" r="4" fill="#f4efe4"/>
+<rect x="590" y="124" width="500" height="260" rx="12" fill="#19181e" stroke="#393643" stroke-width="1"/>
+<text x="610" y="158" font-family="Songti SC, Noto Serif SC, SimSun, serif" font-size="15" fill="#d8d2c6">玄墨 Dimmed<tspan dx="8" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#8f8996">Xuanmo Dimmed</tspan></text>
+<text x="1070" y="158" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="10" fill="#66a9c9" text-anchor="end" letter-spacing="0.6">DARK · DIMMED</text>
+<rect x="610" y="182" width="180" height="8" rx="4" fill="#19181e"/>
+<rect x="610" y="197" width="180" height="8" rx="4" fill="#d8d2c6"/>
+<rect x="610" y="212" width="180" height="8" rx="4" fill="#c57f73"/>
+<rect x="610" y="227" width="180" height="8" rx="4" fill="#69a794"/>
+<rect x="610" y="242" width="180" height="8" rx="4" fill="#66a9c9"/>
+<rect x="890" y="182" width="180" height="132" rx="8" fill="#19181e" stroke="#393643" stroke-width="1"/>
+<rect x="902" y="200" width="140" height="6" rx="3" fill="#61ac85"/>
+<rect x="902" y="220" width="140" height="6" rx="3" fill="#d8d2c6"/>
+<rect x="902" y="240" width="140" height="6" rx="3" fill="#12aa9c"/>
+<circle cx="610" cy="274" r="4" fill="#3c3945"/>
+<circle cx="626" cy="274" r="4" fill="#c27c88"/>
+<circle cx="642" cy="274" r="4" fill="#61ac85"/>
+<circle cx="658" cy="274" r="4" fill="#b78b26"/>
+<circle cx="674" cy="274" r="4" fill="#66a9c9"/>
+<circle cx="690" cy="274" r="4" fill="#bc84a8"/>
+<circle cx="706" cy="274" r="4" fill="#12aa9c"/>
+<circle cx="722" cy="274" r="4" fill="#c4bdb2"/>
+<circle cx="610" cy="294" r="4" fill="#6e6875"/>
+<circle cx="626" cy="294" r="4" fill="#de7897"/>
+<circle cx="642" cy="294" r="4" fill="#92b3a5"/>
+<circle cx="658" cy="294" r="4" fill="#d6a01d"/>
+<circle cx="674" cy="294" r="4" fill="#93b5cf"/>
+<circle cx="690" cy="294" r="4" fill="#d1c2d3"/>
+<circle cx="706" cy="294" r="4" fill="#c7d2d4"/>
+<circle cx="722" cy="294" r="4" fill="#ddd6ca"/>
+<rect x="1116" y="124" width="500" height="260" rx="12" fill="#f7f4ed" stroke="#d6ccb9" stroke-width="1"/>
+<text x="1136" y="158" font-family="Songti SC, Noto Serif SC, SimSun, serif" font-size="15" fill="#35322d">宣纸<tspan dx="8" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#746b5e">Xuanzhi</tspan></text>
+<text x="1596" y="158" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="10" fill="#0f59a4" text-anchor="end" letter-spacing="0.6">LIGHT</text>
+<rect x="1136" y="182" width="180" height="8" rx="4" fill="#f7f4ed"/>
+<rect x="1136" y="197" width="180" height="8" rx="4" fill="#35322d"/>
+<rect x="1136" y="212" width="180" height="8" rx="4" fill="#c34435"/>
+<rect x="1136" y="227" width="180" height="8" rx="4" fill="#1a6840"/>
+<rect x="1136" y="242" width="180" height="8" rx="4" fill="#0f59a4"/>
+<rect x="1416" y="182" width="180" height="132" rx="8" fill="#f7f4ed" stroke="#d6ccb9" stroke-width="1"/>
+<rect x="1428" y="200" width="140" height="6" rx="3" fill="#1a6840"/>
+<rect x="1428" y="220" width="140" height="6" rx="3" fill="#35322d"/>
+<rect x="1428" y="240" width="140" height="6" rx="3" fill="#126e82"/>
+<circle cx="1136" cy="274" r="4" fill="#5b564c"/>
+<circle cx="1152" cy="274" r="4" fill="#c83c2d"/>
+<circle cx="1168" cy="274" r="4" fill="#1a6840"/>
+<circle cx="1184" cy="274" r="4" fill="#806332"/>
+<circle cx="1200" cy="274" r="4" fill="#0f59a4"/>
+<circle cx="1216" cy="274" r="4" fill="#813c85"/>
+<circle cx="1232" cy="274" r="4" fill="#126e82"/>
+<circle cx="1248" cy="274" r="4" fill="#8b8172"/>
+<circle cx="1136" cy="294" r="4" fill="#a1988a"/>
+<circle cx="1152" cy="294" r="4" fill="#c23142"/>
+<circle cx="1168" cy="294" r="4" fill="#207f4c"/>
+<circle cx="1184" cy="294" r="4" fill="#b78b26"/>
+<circle cx="1200" cy="294" r="4" fill="#2b73af"/>
+<circle cx="1216" cy="294" r="4" fill="#ba2f7b"/>
+<circle cx="1232" cy="294" r="4" fill="#0f95b0"/>
+<circle cx="1248" cy="294" r="4" fill="#b3a998"/>
+<rect x="64" y="412" width="500" height="260" rx="12" fill="#e9e2d4" stroke="#cbc0ab" stroke-width="1"/>
+<text x="84" y="446" font-family="Songti SC, Noto Serif SC, SimSun, serif" font-size="15" fill="#2f2b25">宣纸 Dimmed<tspan dx="8" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#665f53">Xuanzhi Dimmed</tspan></text>
+<text x="544" y="446" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="10" fill="#144a74" text-anchor="end" letter-spacing="0.6">LIGHT · DIMMED</text>
+<rect x="84" y="470" width="180" height="8" rx="4" fill="#e9e2d4"/>
+<rect x="84" y="485" width="180" height="8" rx="4" fill="#2f2b25"/>
+<rect x="84" y="500" width="180" height="8" rx="4" fill="#894e54"/>
+<rect x="84" y="515" width="180" height="8" rx="4" fill="#1a6840"/>
+<rect x="84" y="530" width="180" height="8" rx="4" fill="#144a74"/>
+<rect x="364" y="470" width="180" height="132" rx="8" fill="#e9e2d4" stroke="#cbc0ab" stroke-width="1"/>
+<rect x="376" y="488" width="140" height="6" rx="3" fill="#1a6840"/>
+<rect x="376" y="508" width="140" height="6" rx="3" fill="#2f2b25"/>
+<rect x="376" y="528" width="140" height="6" rx="3" fill="#134857"/>
+<circle cx="84" cy="562" r="4" fill="#5f594f"/>
+<circle cx="100" cy="562" r="4" fill="#894e54"/>
+<circle cx="116" cy="562" r="4" fill="#1a6840"/>
+<circle cx="132" cy="562" r="4" fill="#66462a"/>
+<circle cx="148" cy="562" r="4" fill="#144a74"/>
+<circle cx="164" cy="562" r="4" fill="#894276"/>
+<circle cx="180" cy="562" r="4" fill="#134857"/>
+<circle cx="196" cy="562" r="4" fill="#8f8778"/>
+<circle cx="84" cy="582" r="4" fill="#a59c8d"/>
+<circle cx="100" cy="582" r="4" fill="#82111f"/>
+<circle cx="116" cy="582" r="4" fill="#207f4c"/>
+<circle cx="132" cy="582" r="4" fill="#b5851f"/>
+<circle cx="148" cy="582" r="4" fill="#126e82"/>
+<circle cx="164" cy="582" r="4" fill="#894276"/>
+<circle cx="180" cy="582" r="4" fill="#134857"/>
+<circle cx="196" cy="582" r="4" fill="#968c7a"/>
+<rect x="590" y="412" width="500" height="260" rx="12" fill="#0d1822" stroke="#29404f" stroke-width="1"/>
+<text x="610" y="446" font-family="Songti SC, Noto Serif SC, SimSun, serif" font-size="15" fill="#c8d4dd">沧海<tspan dx="8" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#788d9f">Canghai</tspan></text>
+<text x="1070" y="446" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="10" fill="#63bbd0" text-anchor="end" letter-spacing="0.6">DARK</text>
+<rect x="610" y="470" width="180" height="8" rx="4" fill="#0d1822"/>
+<rect x="610" y="485" width="180" height="8" rx="4" fill="#c8d4dd"/>
+<rect x="610" y="500" width="180" height="8" rx="4" fill="#dc5e41"/>
+<rect x="610" y="515" width="180" height="8" rx="4" fill="#1ba784"/>
+<rect x="610" y="530" width="180" height="8" rx="4" fill="#63bbd0"/>
+<rect x="890" y="470" width="180" height="132" rx="8" fill="#0d1822" stroke="#29404f" stroke-width="1"/>
+<rect x="902" y="488" width="140" height="6" rx="3" fill="#1ba784"/>
+<rect x="902" y="508" width="140" height="6" rx="3" fill="#c8d4dd"/>
+<rect x="902" y="528" width="140" height="6" rx="3" fill="#57c3c2"/>
+<circle cx="610" cy="562" r="4" fill="#1b2b36"/>
+<circle cx="626" cy="562" r="4" fill="#e25737"/>
+<circle cx="642" cy="562" r="4" fill="#1ba784"/>
+<circle cx="658" cy="562" r="4" fill="#e2c027"/>
+<circle cx="674" cy="562" r="4" fill="#22a2c3"/>
+<circle cx="690" cy="562" r="4" fill="#c08eaf"/>
+<circle cx="706" cy="562" r="4" fill="#57c3c2"/>
+<circle cx="722" cy="562" r="4" fill="#c7d6df"/>
+<circle cx="610" cy="582" r="4" fill="#5e7385"/>
+<circle cx="626" cy="582" r="4" fill="#ea586c"/>
+<circle cx="642" cy="582" r="4" fill="#45b787"/>
+<circle cx="658" cy="582" r="4" fill="#eed045"/>
+<circle cx="674" cy="582" r="4" fill="#63bbd0"/>
+<circle cx="690" cy="582" r="4" fill="#d1c2d3"/>
+<circle cx="706" cy="582" r="4" fill="#93d5dc"/>
+<circle cx="722" cy="582" r="4" fill="#eef7f2"/>
+<rect x="1116" y="412" width="500" height="260" rx="12" fill="#e8f0ec" stroke="#c7d5cc" stroke-width="1"/>
+<text x="1136" y="446" font-family="Songti SC, Noto Serif SC, SimSun, serif" font-size="15" fill="#2b333e">青瓷<tspan dx="8" font-family="Segoe UI, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#5f6b67">Qingci</tspan></text>
+<text x="1596" y="446" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="10" fill="#126e82" text-anchor="end" letter-spacing="0.6">LIGHT</text>
+<rect x="1136" y="470" width="180" height="8" rx="4" fill="#e8f0ec"/>
+<rect x="1136" y="485" width="180" height="8" rx="4" fill="#2b333e"/>
+<rect x="1136" y="500" width="180" height="8" rx="4" fill="#bc3a46"/>
+<rect x="1136" y="515" width="180" height="8" rx="4" fill="#1a6840"/>
+<rect x="1136" y="530" width="180" height="8" rx="4" fill="#126e82"/>
+<rect x="1416" y="470" width="180" height="132" rx="8" fill="#e8f0ec" stroke="#c7d5cc" stroke-width="1"/>
+<rect x="1428" y="488" width="140" height="6" rx="3" fill="#1a6840"/>
+<rect x="1428" y="508" width="140" height="6" rx="3" fill="#2b333e"/>
+<rect x="1428" y="528" width="140" height="6" rx="3" fill="#495c69"/>
+<circle cx="1136" cy="562" r="4" fill="#4f5b5a"/>
+<circle cx="1152" cy="562" r="4" fill="#c23142"/>
+<circle cx="1168" cy="562" r="4" fill="#1a6840"/>
+<circle cx="1184" cy="562" r="4" fill="#66462a"/>
+<circle cx="1200" cy="562" r="4" fill="#126e82"/>
+<circle cx="1216" cy="562" r="4" fill="#813c85"/>
+<circle cx="1232" cy="562" r="4" fill="#495c69"/>
+<circle cx="1248" cy="562" r="4" fill="#7d8983"/>
+<circle cx="1136" cy="582" r="4" fill="#a5b3ac"/>
+<circle cx="1152" cy="582" r="4" fill="#82111f"/>
+<circle cx="1168" cy="582" r="4" fill="#207f4c"/>
+<circle cx="1184" cy="582" r="4" fill="#b78b26"/>
+<circle cx="1200" cy="582" r="4" fill="#11659a"/>
+<circle cx="1216" cy="582" r="4" fill="#894276"/>
+<circle cx="1232" cy="582" r="4" fill="#134857"/>
+<circle cx="1248" cy="582" r="4" fill="#8f9c96"/>
+</svg>

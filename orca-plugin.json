@@ -5,14 +5,16 @@
   "id": "inkstone-theme",
   "publisher": "wahaha1024",
   "name": "Inkstone for Orca",
-  "version": "0.5.1",
-  "description": "墨观 Inkstone — six Chinese-colour themes (three light, three dark) for the Orca interface, each with a matching terminal palette.",
+  "version": "0.5.2",
+  "description": "Six Chinese-colour themes for Orca — Xuanmo, Xuanzhi, Canghai and Qingci, three light and three dark, each with a matching terminal palette. 墨观",
   "author": {
     "name": "wahaha1024",
     "url": "https://github.com/wahaha1024"
   },
   "repository": "https://github.com/wahaha1024/inkstone-orca",
+  "homepage": "https://github.com/wahaha1024/inkstone",
   "license": "MIT",
+  "icon": "images/icon.png",
   "engines": {
     "orca": ">=1.4.245"
   },
@@ -82,5 +84,47 @@
       }
     ]
   },
-  "capabilities": []
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "墨观 Inkstone: six Chinese-colour Orca themes, three light and three dark"
+  },
+  "screenshots": [
+    {
+      "path": "images/xuanmo.png",
+      "alt": "玄墨 Xuanmo — pine-soot ink, cinnabar annotations (editor and terminal)",
+      "caption": "玄墨 Xuanmo — pine-soot ink, cinnabar annotations",
+      "theme": "dark"
+    },
+    {
+      "path": "images/xuanzhi.png",
+      "alt": "宣纸 Xuanzhi — warm xuan paper, mineral washes (editor and terminal)",
+      "caption": "宣纸 Xuanzhi — warm xuan paper, mineral washes",
+      "theme": "light"
+    },
+    {
+      "path": "images/canghai.png",
+      "alt": "沧海 Canghai — deep-sea twilight, blue-green minerals (editor and terminal)",
+      "caption": "沧海 Canghai — deep-sea twilight, blue-green minerals",
+      "theme": "dark"
+    },
+    {
+      "path": "images/qingci.png",
+      "alt": "青瓷 Qingci — moon-white glaze, sky after rain (editor and terminal)",
+      "caption": "青瓷 Qingci — moon-white glaze, sky after rain",
+      "theme": "light"
+    },
+    {
+      "path": "images/xuanmo-dimmed.png",
+      "alt": "玄墨 Dimmed — the same ink, lights turned down (editor and terminal)",
+      "caption": "玄墨 Dimmed — the same ink, lights turned down",
+      "theme": "dark"
+    },
+    {
+      "path": "images/xuanzhi-dimmed.png",
+      "alt": "宣纸 Dimmed — aged paper in afternoon light (editor and terminal)",
+      "caption": "宣纸 Dimmed — aged paper in afternoon light",
+      "theme": "light"
+    }
+  ]
 }

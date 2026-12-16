@@ -1,81 +1,103 @@
-# 墨观 Inkstone · Orca 主题
+[English](README.md) | [简体中文](README.zh-CN.md)
 
-六套中国色配色 —— 三浅三深 —— 由同一份语义色板生成，同时绘制 Orca 的界面与终端。版本 0.5.2。
+# 墨观 Inkstone for Orca
 
-[![Version](https://img.shields.io/badge/version-0.5.2-c34435?style=flat-square)](https://github.com/wahaha1024/inkstone-orca/releases)
+**Six Chinese traditional colour themes for [Orca](https://orca.dev)** — three light, three dark — built from a single semantic palette, so the Orca interface, code editor and agent terminal share the same ink.
+
+[![Orca Plugins](https://img.shields.io/badge/Orca_Plugins-Install_One--Click-c34435?style=flat-square)](https://orca.dev/plugins/wahaha1024/inkstone-orca)
+[![Version](https://img.shields.io/badge/version-0.5.3-c34435?style=flat-square)](https://github.com/wahaha1024/inkstone-orca/releases)
+[![Stars](https://img.shields.io/github/stars/wahaha1024/inkstone-orca?style=flat-square&color=c34435)](https://github.com/wahaha1024/inkstone-orca/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-c34435?style=flat-square)](LICENSE)
-[![墨观 Inkstone](https://img.shields.io/badge/%E5%A2%A8%E8%A7%82-Inkstone-c34435?style=flat-square)](https://github.com/wahaha1024/inkstone)
+[![Inkstone](https://img.shields.io/badge/Ecosystem-Inkstone_%E5%A2%A8%E8%A7%82-c34435?style=flat-square)](https://github.com/wahaha1024/inkstone)
 
-![墨观 Inkstone 六套主题](images/cover.png)
+![墨观 Inkstone — six themes](images/cover.png)
 
-## 六个主题
+## Why Inkstone
 
-| 主题 | 明暗 | 配色卡 |
-| --- | --- | --- |
-| Inkstone Xuanmo（玄墨） | 暗 | [看配色](docs/themes/inkstone-xuanmo.svg) |
-| Inkstone Xuanmo Dimmed（玄墨 Dimmed） | 暗 | [看配色](docs/themes/inkstone-xuanmo-dimmed.svg) |
-| Inkstone Xuanzhi（宣纸） | 浅 | [看配色](docs/themes/inkstone-xuanzhi.svg) |
-| Inkstone Xuanzhi Dimmed（宣纸 Dimmed） | 浅 | [看配色](docs/themes/inkstone-xuanzhi-dimmed.svg) |
-| Inkstone Canghai（沧海） | 暗 | [看配色](docs/themes/inkstone-canghai.svg) |
-| Inkstone Qingci（青瓷） | 浅 | [看配色](docs/themes/inkstone-qingci.svg) |
+- **Unified UI & agent terminal** — every app theme ships with a matching ANSI terminal palette derived from the same semantic tokens, so code, chat panes and agent CLI output sit in one cohesive workspace.
+- **Standard and Dimmed variants** — inspired by traditional Chinese pigments (pine-soot ink, warm xuan paper, celadon glaze, mineral blues), with lower-glare Dimmed variants for softer rooms and longer sessions.
+- **Content-only, zero overhead** — a pure data plugin (`execution: "data"`). No plugin code runs; it installs in one click from the Orca plugin directory.
 
-每个主题都带一份界面主题（界面配色 + 代码高亮）与一份同名终端色板，所以编辑器旁边的终端是同一块墨。
+## The six themes
 
-## 每套主题
+| Theme | Mode | Imagery & best for | Palette |
+| --- | --- | --- | --- |
+| **Inkstone Xuanmo** (玄墨) | Dark | Pine-soot ink & cinnabar — long night coding sessions | [Palette](docs/themes/inkstone-xuanmo.svg) |
+| **Inkstone Xuanmo Dimmed** (玄墨 Dimmed) | Dark | Softer, deeper ink — dim rooms, low-glare focus | [Palette](docs/themes/inkstone-xuanmo-dimmed.svg) |
+| **Inkstone Xuanzhi** (宣纸) | Light | Warm xuan paper & mineral washes — daylight coding | [Palette](docs/themes/inkstone-xuanzhi.svg) |
+| **Inkstone Xuanzhi Dimmed** (宣纸 Dimmed) | Light | Aged book-page gray — glare-free afternoon light | [Palette](docs/themes/inkstone-xuanzhi-dimmed.svg) |
+| **Inkstone Canghai** (沧海) | Dark | Deep-sea twilight & mineral teal — a calm cool canvas | [Palette](docs/themes/inkstone-canghai.svg) |
+| **Inkstone Qingci** (青瓷) | Light | Moon-white Ru ware celadon — crisp, minimal light desks | [Palette](docs/themes/inkstone-qingci.svg) |
 
-### 玄墨 Xuanmo · 暗
+## Previews
 
-![玄墨 Xuanmo](images/xuanmo.png)
+### Xuanmo (玄墨) · Ink Dark
 
-松烟墨打底，朱砂作批注。深色画布把亮度让给代码，红色只留给需要被看见的地方——适合夜里长时间写代码。
+![Xuanmo](images/xuanmo.png)
 
-### 玄墨 Dimmed · 暗
+Pine-soot ink underfoot, cinnabar for annotations. The dark canvas gives the brightness back to your code, and red is kept for what needs to be seen — built for long nights.
 
-![玄墨 Dimmed](images/xuanmo-dimmed.png)
+### Xuanmo Dimmed (玄墨 Dimmed) · Soft Ink Dark
 
-同一方墨，把灯调暗一档。画布更沉、墨色不灰，矿物颜料只退半步饱和度——适合光线柔和的房间。
+![Xuanmo Dimmed](images/xuanmo-dimmed.png)
 
-### 宣纸 Xuanzhi · 浅
+The same ink with the lights turned down. A deeper canvas, ink that never turns gray, and pigments that give up half a step of saturation — for softer rooms.
 
-![宣纸 Xuanzhi](images/xuanzhi.png)
+### Xuanzhi (宣纸) · Warm Paper Light
 
-生宣的暖白底色，松烟写字，青绿设色。纸是暖的、墨是冷的，矿物色在中间过渡；关键字用降彩的鹤顶红，像朱批而不是警告。
+![Xuanzhi](images/xuanzhi.png)
 
-### 宣纸 Dimmed · 浅
+Raw xuan paper, pine-soot ink, mineral washes. Warm paper, cool ink, and mineral colours in between; keywords use a softened cinnabar that reads as a brush annotation, not an alarm.
 
-![宣纸 Dimmed](images/xuanzhi-dimmed.png)
+### Xuanzhi Dimmed (宣纸 Dimmed) · Aged Paper Light
 
-陈纸的暖灰，墨色再深一分。像旧书页在下午的光线里：纸不刺眼，颜料褪了半度，但仍认得出每一种颜色。
+![Xuanzhi Dimmed](images/xuanzhi-dimmed.png)
 
-### 沧海 Canghai · 暗
+Aged paper in warm gray, with ink a shade deeper. Like an old book page in afternoon light: the paper stops glaring, the pigments fade half a step, but every hue is still recognizable.
 
-![沧海 Canghai](images/canghai.png)
+### Canghai (沧海) · Deep Sea Dark
 
-深海暮色作底，青绿矿物铺开，银朱只做海面上的一点反光。冷色画布安静，但不至于单调。
+![Canghai](images/canghai.png)
 
-### 青瓷 Qingci · 浅
+Deep-sea twilight, blue-green minerals, a single touch of vermilion. A cool canvas that stays quiet without going flat.
 
-![青瓷 Qingci](images/qingci.png)
+### Qingci (青瓷) · Celadon Light
 
-月白釉底，青灰题字，雨过天青。像一件汝窑器：颜色都在釉下，不抢字；适合白天和浅色桌面。
+![Qingci](images/qingci.png)
 
-## 安装
+Moon-white glaze, blue-gray ink, sky-after-rain. Like a Ru ware bowl: the colour sits under the glaze and never competes with the text — for daylight and light desks.
 
-在 Orca 插件目录里搜 "Inkstone"（**Settings → Plugins**），或在[目录页](https://orca.dev/plugins/wahaha1024/inkstone-orca)点 **Open in Orca**。装好后在 **Settings → Appearance** 分别选浅色与深色主题：
+## Install
 
-- **浅色主题** —— Inkstone Xuanzhi、Inkstone Xuanzhi Dimmed、Inkstone Qingci
-- **深色主题** —— Inkstone Xuanmo、Inkstone Xuanmo Dimmed、Inkstone Canghai
+### Option 1: Orca plugin directory (recommended)
 
-终端色板单独选：**Settings → Terminal** 里挑同名主题。
+Open the [Inkstone plugin page](https://orca.dev/plugins/wahaha1024/inkstone-orca) and click **Open in Orca**, or open Orca → **Settings → Plugins** and search for `Inkstone`, then click **Install**. The first time you use the community catalog, add it once with **Add marketplace**: URL `https://github.com/stablyai/orca-community-plugins.git`, Ref `main`.
 
-也可以按 Git 仓库直接装：**Settings → Plugins → Add plugin → From a Git URL**，填 `https://github.com/wahaha1024/inkstone-orca#v0.5.2`。
+### Option 2: Git URL
 
-## 许可
+In Orca, go to **Settings → Plugins → Add plugin → From a Git URL** and enter:
 
-MIT，与墨观本身一致。配图由仓库内的 `themes/*.json` 与 `terminal/*.json` 生成：`node tools/render-previews.mjs`（SVG 配色卡）、`python3 tools/render-store-images.py`（插件目录封面、图标与截图）。
+```text
+https://github.com/wahaha1024/inkstone-orca#v0.5.3
+```
 
-## English
+## Activation & recommended setup
 
-Six Chinese-colour themes for Orca — three light, three dark — that paint the interface and the terminal from one semantic palette. Install it from the plugin directory (**Settings → Plugins**, search "Inkstone"), then pick an app theme under **Settings → Appearance** and the matching palette under **Settings → Terminal**. Part of [Inkstone](https://github.com/wahaha1024/inkstone); licensed MIT.
+1. **App theme** — **Settings → Appearance**, pick a light and a dark theme:
+   - Light: `Inkstone Xuanzhi`, `Inkstone Xuanzhi Dimmed`, or `Inkstone Qingci`
+   - Dark: `Inkstone Xuanmo`, `Inkstone Xuanmo Dimmed`, or `Inkstone Canghai`
+2. **Terminal palette** — **Settings → Terminal**, choose the matching `Inkstone *` terminal theme so agent CLI output aligns with the UI.
+3. **Fonts** (optional) — Inkstone pairs well with Maple Mono CN, IBM Plex Mono or JetBrains Mono for code and terminals, and LXGW WenKai for prose and CJK text.
 
-Read this document in English: [README.en.md](README.en.md).
+## Inkstone ecosystem
+
+This plugin is part of the broader [墨观 Inkstone](https://github.com/wahaha1024/inkstone) project, bringing Chinese traditional colour palettes to editors, terminals and AI agent environments. If you enjoy Inkstone for Orca, a star on either repository is appreciated.
+
+## Development & license
+
+Licensed under [MIT](LICENSE). Preview assets are generated from this repository's own `themes/*.json` and `terminal/*.json`, so the visuals always reflect the exact shipped colours:
+
+```bash
+node tools/render-previews.mjs        # SVG palette cards in docs/themes/
+python3 tools/render-store-images.py  # store cover, icon and screenshots in images/
+```

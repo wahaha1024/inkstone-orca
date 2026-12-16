@@ -3,10 +3,9 @@
   "manifestVersion": 2,
   "execution": "data",
   "id": "inkstone-theme",
-  "publisher": "wahaha1024",
   "name": "Inkstone for Orca",
-  "version": "0.5.2",
-  "description": "Six Chinese-colour themes for Orca — Xuanmo, Xuanzhi, Canghai and Qingci, three light and three dark, each with a matching terminal palette. 墨观",
+  "version": "0.5.3",
+  "description": "Inkstone (墨观) — six Chinese traditional colour themes (warm paper, celadon, pine-soot ink, deep sea; three light, three dark) with matching ANSI terminal palettes.",
   "author": {
     "name": "wahaha1024",
     "url": "https://github.com/wahaha1024"
@@ -16,7 +15,7 @@
   "license": "MIT",
   "icon": "images/icon.png",
   "engines": {
-    "orca": ">=1.4.245"
+    "orca": ">=1.4.246"
   },
   "contributes": {
     "themes": [
@@ -87,43 +86,43 @@
   "capabilities": [],
   "cover": {
     "path": "images/cover.png",
-    "alt": "墨观 Inkstone: six Chinese-colour Orca themes, three light and three dark"
+    "alt": "Inkstone (墨观): six Chinese traditional colour themes for Orca — three light and three dark with matching terminal palettes"
   },
   "screenshots": [
     {
       "path": "images/xuanmo.png",
-      "alt": "玄墨 Xuanmo — pine-soot ink, cinnabar annotations (editor and terminal)",
-      "caption": "玄墨 Xuanmo — pine-soot ink, cinnabar annotations",
+      "alt": "Inkstone Xuanmo (Ink Dark) — pine-soot dark canvas with cinnabar accents across Orca editor and agent terminal",
+      "caption": "Xuanmo (Ink Dark) — Pine-soot dark theme with restrained cinnabar accents",
       "theme": "dark"
     },
     {
       "path": "images/xuanzhi.png",
-      "alt": "宣纸 Xuanzhi — warm xuan paper, mineral washes (editor and terminal)",
-      "caption": "宣纸 Xuanzhi — warm xuan paper, mineral washes",
+      "alt": "Inkstone Xuanzhi (Warm Paper) — warm xuan paper light theme with mineral washes across Orca editor and agent terminal",
+      "caption": "Xuanzhi (Warm Paper) — Warm paper light theme with mineral accents",
       "theme": "light"
     },
     {
       "path": "images/canghai.png",
-      "alt": "沧海 Canghai — deep-sea twilight, blue-green minerals (editor and terminal)",
-      "caption": "沧海 Canghai — deep-sea twilight, blue-green minerals",
+      "alt": "Inkstone Canghai (Deep Sea) — cool deep-sea twilight dark theme with blue-green minerals and vermilion highlight",
+      "caption": "Canghai (Deep Sea) — Cool twilight dark theme with blue-green mineral hues",
       "theme": "dark"
     },
     {
       "path": "images/qingci.png",
-      "alt": "青瓷 Qingci — moon-white glaze, sky after rain (editor and terminal)",
-      "caption": "青瓷 Qingci — moon-white glaze, sky after rain",
+      "alt": "Inkstone Qingci (Celadon Light) — moon-white glaze light theme inspired by Ru ware celadon",
+      "caption": "Qingci (Celadon Light) — Calm moon-white glaze for bright daylight workspaces",
       "theme": "light"
     },
     {
       "path": "images/xuanmo-dimmed.png",
-      "alt": "玄墨 Dimmed — the same ink, lights turned down (editor and terminal)",
-      "caption": "玄墨 Dimmed — the same ink, lights turned down",
+      "alt": "Inkstone Xuanmo Dimmed (Soft Ink Dark) — deeper low-saturation dark theme for soft-lit rooms",
+      "caption": "Xuanmo Dimmed (Soft Ink) — Lower-contrast dark variant for dim rooms",
       "theme": "dark"
     },
     {
       "path": "images/xuanzhi-dimmed.png",
-      "alt": "宣纸 Dimmed — aged paper in afternoon light (editor and terminal)",
-      "caption": "宣纸 Dimmed — aged paper in afternoon light",
+      "alt": "Inkstone Xuanzhi Dimmed (Aged Paper Light) — warm-gray low-glare light theme for long reading and coding sessions",
+      "caption": "Xuanzhi Dimmed (Aged Paper) — Low-glare warm-gray paper for afternoon light",
       "theme": "light"
     }
   ]
